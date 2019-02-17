@@ -31,7 +31,7 @@ However, testing it in minecraft, I found it to be too buggy to fully work. The 
 int amount = 16; //The amount of boxes to have per connection (in this block)
 //iterate through every connection in a block
 for (Connection connection : connections) {
-    double[] intersections = connection.intersection; //The intersections. Each component is between 0 and 1, and represents the position at which the line intersects this block 
+    ConnetionIntersecion intersections = connection.intersection; //The intersections. Each component is between 0 and 1, and represents the position at which the line intersects this block 
     double x = (intersections.x2 - intersections.x1) / amount; //The size of the x component per collision box
     double z = (intersections.z2 - intersections.z1) / amount; //The size of the z component per collision box
     
@@ -55,8 +55,8 @@ Redoing this was pretty simple:
 ``` java
 int amount = 16; //The amount of boxes to have per connection (in this block)
 //iterate through every connection in a block
-for (connection : connections) {
-    double[] intersections = connection.intersection; //The intersections. Each component is between 0 and 1, and represents the position at which the line intersects this block 
+for (Connction connection : connections) {
+    ConnetionIntersecion intersections = connection.intersection; //The intersections. Each component is between 0 and 1, and represents the position at which the line intersects this block 
     double x = (intersections.x2 - intersections.x1) / amount; //The size of the x component per collision box
     double y = (intersections.y2 - intersections.y1) / amount; //The size of the y component per collision box
     double z = (intersections.z2 - intersections.z1) / amount; //The size of the z component per collision box
