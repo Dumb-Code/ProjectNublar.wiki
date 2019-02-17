@@ -119,7 +119,7 @@ As you can see in that gif, you are able to right click to rotate the fence pole
 <img title="Taken on Dec 20th at 00:07" alt="Fence Pole Rotation" height="250px" src="https://raw.githubusercontent.com/Dumb-Code/Dumb-Code.github.io/master/images/posts/fences/fence_pole_rotate_180.png">  
 For fences with 2+ connections, the same issue applies, so allowing the user to right click to rotate 180° is the best option.  
 
-I then left town to visit family over Christmas, meaning I was unable to work on the fences. Our texture artists however, where, and where able to texture the fence pole into what it is now:   
+I then left town to visit family over Christmas, meaning I was unable to work on the fences. Our texture artists however, were, and were able to texture the fence pole into what it is now:   
 <img title="Taken on Dec 27th at 12:23" alt="Fence Pole Rotation" height="250px" src="https://github.com/Dumb-Code/Dumb-Code.github.io/raw/master/images/posts/fences/fence_rendering_texture_done.png">  
 ## Raytracing Collision
 The next thing that I wanted to do was the player raytracing. Similar to the rayracing described before, player raytracing is the math behind seeing if the player is looking at a block or not. To do this, Minecraft gets where the players eyes are, and the direction the player is looking in. The Vec3 start is defined as the players end, and the Vec3 end is `playerEyes.add(playerLook.scale(dist))`, with "dist" being the length the player can reach.  
