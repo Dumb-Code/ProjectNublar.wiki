@@ -11,7 +11,7 @@ Looking at the fences, it can be pretty obvious why raytracing was needed. I nee
 
 ### Testing
 Testing the raytracing and the intersection:  
-<img title="Recorded at Dec 10th on 23:00" alt="Bresenham" height="250px" src="https://github.com/Dumb-Code/Dumb-Code.github.io/raw/master/images/posts/fences/Bresenham.gif">
+<img title="Recorded at Dec 10th on 23:00" alt="Bresenham" height="250px" src="https://github.com/Dumb-Code/Dumb-Code.github.io/raw/master/images/posts/fences/bresenham.gif">
 <img title="Recorded at Dec 11th on 00:04" alt="Liang-Barsky" height="250px" src="https://github.com/Dumb-Code/Dumb-Code.github.io/raw/master/images/posts/fences/Liang-Barsky.gif">  
 (Note that these videos are not the first iteration of code. They are a recording of the first working test of the maths logic)
 
@@ -43,7 +43,7 @@ for (Connection connection : connections) {
 }
 ```
 This lead to the very first collision working prototype (ignore the dodgy rendering):   
-<img title="Recorded on Dec 11th at 21:34" alt="Collision-Detection" height="250px" src="https://github.com/Dumb-Code/Dumb-Code.github.io/raw/master/images/posts/fences/Collision-Detection.gif">  
+<img title="Recorded on Dec 11th at 21:34" alt="Collision-Detection" height="250px" src="https://github.com/Dumb-Code/Dumb-Code.github.io/raw/master/images/posts/fences/collision-detection.gif">  
 ## Inclines
 Currently, all the maths works, but the fences cannot incline. I wasn't originally going to allow them to, as doing so would mean re-writing a huge percentage of the current code, but after some convincing, I decided to look into it.
 #### Re-Math
