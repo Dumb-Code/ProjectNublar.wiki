@@ -12,7 +12,7 @@ Looking at the fences, it can be pretty obvious why raytracing was needed. I nee
 ### Testing
 Testing the raytracing and the intersection:  
 <img title="Recorded at Dec 10th on 23:00" alt="Bresenham" height="250px" src="https://github.com/Dumb-Code/Dumb-Code.github.io/raw/master/images/posts/fences/bresenham.gif">
-<img title="Recorded at Dec 11th on 00:04" alt="Liang-Barsky" height="250px" src="https://github.com/Dumb-Code/Dumb-Code.github.io/raw/master/images/posts/fences/Liang-Barsky.gif">  
+<img title="Recorded at Dec 11th on 00:04" alt="Liang-Barsky" height="250px" src="https://github.com/Dumb-Code/Dumb-Code.github.io/raw/master/images/posts/fences/liang-barsky.gif">  
 (Note that these videos are not the first iteration of code. They are a recording of the first working test of the maths logic)
 
 ## Collision
